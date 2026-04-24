@@ -1,0 +1,32 @@
+[
+  {
+    "title" : "karina",
+    "image" : "images/karina.jpeg",
+    "desc" : "ini adalah movie 1"
+  },
+  {
+    "title" : "aku pnp",
+    "image" : "images/akupnp.jpg",
+    "desc" : "ini adalah movie 2"
+  },
+  {
+    "title" : "onic",
+    "image" : "images/gambar1.png",
+    "desc" : "ini adalah movie 3"
+  },
+  {
+    "title" : "madrid",
+    "image" : "images/madrid.jpg",
+    "desc" : "ini adalah movie 4"
+  },
+  {
+    "title" : "qinshihuang",
+    "image" : "images/qinshihuang.jpeg",
+    "desc" : "ini adalah movie 5"
+  },
+  {
+    "title" : "rumah sakit",
+    "image" : "images/rs1.png",
+    "desc" : "ini adalah movie 6"
+  }
+]
