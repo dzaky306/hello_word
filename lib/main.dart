@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:hello_word/pages/page_formregis.dart';
 import 'package:hello_word/pages/page_gambar2.dart';
+import 'package:hello_word/pages/page_list_berita.dart';
 import 'package:hello_word/pages/page_listview.dart';
+import 'package:hello_word/pages/page_login.dart';
+import 'package:hello_word/pages/page_maps.dart';
+import 'package:hello_word/pages/page_maps_dua.dart';
 import 'package:hello_word/pages/page_movie_grid.dart';
 import 'package:hello_word/pages/page_photos_json.dart';
 import 'package:hello_word/pages/page_row_column.dart';
@@ -11,6 +15,7 @@ import 'package:hello_word/pages/page_stack.dart';
 import 'package:hello_word/pages/page_gambar1.dart';
 import 'package:hello_word/pages/page_home_movie.dart';
 import 'package:hello_word/pages/page_user_json.dart';
+import 'package:hello_word/pages/page_register.dart';
 
 void main() {
   runApp(const MyApp());
@@ -42,7 +47,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const PageUsersJson(),
+      home: const PageLogin(),
       debugShowCheckedModeBanner: false,
     );
   }
